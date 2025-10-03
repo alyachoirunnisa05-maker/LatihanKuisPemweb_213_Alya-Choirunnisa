@@ -1,0 +1,138 @@
+
+
+body
+{
+    font-family: 'Poppins', sans-serif;
+    margin : 0;
+    height: 100%;
+    width: 100%;
+    background : #0f0f0f;
+    position: relative;
+}
+
+body::before
+{
+    content: "";
+    position: absolute;
+    overflow: hidden;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    bottom: -300px;
+    right: -300px;
+    background: radial-gradient(circle, #5F30F8, #FC8867, transparent 80%);
+    filter: blur(50px);
+    z-index: 0;
+    position: fixed;
+}
+
+.judul
+{
+    padding-left: 1px;
+    width: 300px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    background: linear-gradient(to right, #5F30F8, #FC8867);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.head{
+    align-items: center;
+    display: flex;
+    padding-left: 180px;
+    padding-top: 20px;
+    position: fixed;
+}
+
+.kata
+{
+    margin-left: 10px;
+    color : rgba(255, 255, 255, 0.408);
+}
+
+.card 
+{
+    margin-left: 20px;
+    font-size : 15px;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color : rgba(255, 255, 255, 0.408);
+    background-color: #48464640;
+    height: 500px;
+    gap: 15px;
+    padding: 20px;
+
+
+}
+
+/* .card-body
+{
+    display: grid;
+    border-radius: 5%;
+    height: 300px;
+    padding: 40px;
+    width: 250px;
+} */
+
+img 
+{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%; 
+  object-fit: cover;   
+}
+
+.scroll
+{
+    display: flex;
+    margin-left: 20px;
+    width: 140rem;
+    padding-top: 200px;
+    padding-left: 100px;
+
+    transition: transform 0.5s ease;
+
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.arrow 
+{
+    display: flex;
+    padding-left: 70rem;
+    gap: 5px;
+    position: fixed;
+}
+
+.button 
+{
+    border: none;
+    border-radius: 5px;
+    background-color: #2d272a;
+    width: 45px;
+    height: 35px;
+}
+
+.button:hover 
+{
+    background-color: rgba(43,39,41, 0.7);
+}
+
+.button:active 
+{
+    transform: scale(0.95);
+}
+
+.scroll::-webkit-scrollbar
+{
+    display: none;
+}
